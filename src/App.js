@@ -5,8 +5,6 @@ function App() {
   const [number, setnumber] = useState(0);
   const [first, setfirst] = useState(0);
 
-  console.log(first);
-
   const handleInput = (e) => {
     setnumber(e.target.value);
   };
