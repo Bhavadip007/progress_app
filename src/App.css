@@ -1,38 +1,70 @@
 .App {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+  background-color: #242424;
+  height: 100vh;
   align-items: center;
+  display:flex;
+  flex-direction: column;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+}
+
+.Header{
+  color: white;
+  font-size: 30px;
+  /* margin: 0; */
+  padding: 0;
+}
+
+.input-number{
+  width: 120px;
+  font-size: 1rem;
+  margin-right:10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: .5rem;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.button{
+  background-color: #007bff;
+  border: none;
+  border-radius: 4px;
+  padding: .5rem 1.5rem;
+  font-size: 1rem;
+  color: white;
+  cursor: pointer;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.controls{
+  margin-bottom: 1rem;
+}
+
+.progress-container{
+height: 30px;
+background-color: #f0f0f0;
+border-radius: 15px;
+display: flex;
+justify-content: center;
+align-items: center;
+overflow: hidden;
+box-shadow: inset 0 2px 5px #0000001a;
+position: relative;
+}
+
+.progress-bar{
+  height: 100%;
+  background: linear-gradient(90deg,#007bff,#00bfff);
+  border-radius: 15px 0 0 15px;
+  transition: width 0.1s linear;
+  box-shadow: 0 0 10px #007bff80;
+  left: 0;
+  position: absolute;
+}
+
+.progress-text{
+  position: absolute;
+  color: #333;
+  font-weight: bold;
+  z-index: 1;
+  mix-blend-mode: difference;
 }
